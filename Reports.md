@@ -21,7 +21,7 @@ This report requires a Davis Wireless Vantage Pro2 weather station with the opti
 
 This report adds up the total number of hours leaf wetness met or exceeded a chosen threshold while a chosen temperature sensor fell within a particular range. The results are calculated for all enabled Leaf Wetness sensors. Output formatting is the same as WeatherLink. 
 
-![Leaf Wet Hours Criteria](http://fremont.zx.net.nz/~david/github_images/leaf-wetness-criteria.png)
+![Leaf Wet Hours Criteria](http://fremont.zx.net.nz/~david/github_images/leaf-wetness-criteria-50.png)
 ![Leaf Wet Hours](http://fremont.zx.net.nz/~david/github_images/leaf-wet-hours-50.png)
 
 ## Monthly Averages
@@ -51,8 +51,8 @@ Soil temperature hours can be used to select a time to plant based on the portio
 
 While this report is available for all weather stations and temperature sensors it is best used with a Wireless Davis Vantage Pro2 equipped with a #6345 Leaf & Soil Transmitter and a #6470 Soil Temperature probe. 
 
-![Soil Temperature Hours Criteria](http://fremont.zx.net.nz/~david/github_images/soil-temperature-hours-criteria.png)
-![Soil Temperature Hours](http://fremont.zx.net.nz/~david/github_images/soil-temperature-hours.png)
+![Soil Temperature Hours Criteria](http://fremont.zx.net.nz/~david/github_images/soil-temperature-hours-criteria-50.png)
+![Soil Temperature Hours](http://fremont.zx.net.nz/~david/github_images/soil-temperature-hours-50.png)
 
 ## Station Records
 This report shows records (highs and lows) over the weather stations entire data set along with the times those records were set.
@@ -80,7 +80,7 @@ Note that the numbers produced by this report are not a true count of sunshine h
 
 This report implements two algorithms for calculating maximum solar radiation. Each algorithm takes a parameter which you may wish to adjust for your location. Additionally the threshold altered to control how close the solar radiation sensors must be to the calculated maximum for it to be considered bright sunshine. The Raw Data output produced by this report may be useful in fine-tuning these parameters. 
 
-![Sunshine Hours Criteria](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-criteria.png)
-![Sunshine Hours A](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-a.png)
-![Sunshine Hours B](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-b.png)
-![Sunshine Hours C](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-c.png)
+![Sunshine Hours Criteria](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-criteria-50.png)
+![Sunshine Hours A](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-a-50.png)
+![Sunshine Hours B](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-b-50.png)
+![Sunshine Hours C](http://fremont.zx.net.nz/~david/github_images/sunshine-hours-c-50.png)
