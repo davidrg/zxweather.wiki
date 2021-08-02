@@ -4,6 +4,6 @@ Some features include:
 * Works over the internet
 * Custom charts - any variables, any timespan
 * Plots of current conditions
-* Reports
+* [[Reports|Reports]]
 
 ![Main Window](http://weather.zx.net.nz/s/sb/desktop/images/main_window.png)
