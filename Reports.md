@@ -13,6 +13,8 @@ The Desktop Client currently includes the following reports:
 
 Some reports require specific hardware. Not all reports work over the internet.
 
+Reports are built in a mix of SQL, JavaScript and Mustache templates. Customisation is possible as are adding entirely new reports - the Desktop Client Report Authoring manual covers how they're built in detail.
+
 ## Data Gaps
 This report is not available over the internet. It displays all gaps in the stations historical record along with how many samples are missing and a description for the gap if one is available.
 
