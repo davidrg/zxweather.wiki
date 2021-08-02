@@ -22,7 +22,7 @@ This report requires a Davis Wireless Vantage Pro2 weather station with the opti
 This report adds up the total number of hours leaf wetness met or exceeded a chosen threshold while a chosen temperature sensor fell within a particular range. The results are calculated for all enabled Leaf Wetness sensors. Output formatting is the same as WeatherLink. 
 
 ![Leaf Wet Hours Criteria](http://fremont.zx.net.nz/~david/github_images/leaf-wetness-criteria.png)
-![Leaf Wet Hours](http://fremont.zx.net.nz/~david/github_images/leaf-wet-hours.png)
+![Leaf Wet Hours](http://fremont.zx.net.nz/~david/github_images/leaf-wet-hours-50.png)
 
 ## Monthly Averages
 This report shows average conditions for each of the twelve months over the stations entire dataset. Useful as a source of numbers for the NOAA Year Summary report if official figures are unavailable for your location.
