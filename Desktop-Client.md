@@ -1,9 +1,12 @@
 The Desktop Client is one of two user interfaces provided by zxweather (the other being the Web Interface). Its a native application for desktop computers running Windows and Linux. A MacOS X version shouldn't be too hard to produce either if a Mac were available for development and test work.
 
 Some features include:
-* Works over the internet
+* Works over the internet; can be used anywhere in the world with no loss in functionality.
 * Custom charts - any variables, any timespan
 * Plots of current conditions
+* Export data to CSV
+* Show data in a sortable grid optionally with an aggregate function applied
+* [[Browse stored images|Images Window]]
 * [[Reports|Reports]]
 
 ![Main Window](http://weather.zx.net.nz/s/sb/desktop/images/main_window.png)
