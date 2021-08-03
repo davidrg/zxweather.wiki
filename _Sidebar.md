@@ -4,3 +4,4 @@
   * [[Images Window|Images Window]]
   * [[Reports|Reports]]
 * [[Web Interface]]
+* [[Data Loggers]]
