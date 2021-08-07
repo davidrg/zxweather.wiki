@@ -1,6 +1,7 @@
 # Topics
 * [[Home|Home]]
 * [[Desktop Client|Desktop Client]]
+  * [[Charts|Desktop-Client-Charts]]
   * [[Images Window|Images Window]]
   * [[Reports|Reports]]
   * [[Connection Options|Desktop-Client-Connection-Options]]
