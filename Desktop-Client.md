@@ -5,7 +5,7 @@ Some features include:
 * [[Custom charts|Desktop-Client-Charts]] - any variables, any timespan
 * [[Plots of current conditions|Desktop-Client-Live-Charts]]
 * [[Export data to CSV|Desktop-Client---Export-Data]] and other delimited text formats
-* Show data in a sortable grid optionally with an aggregate function applied
+* [[Show data in a sortable grid|Desktop-Client---View-Data]] optionally with an aggregate function applied
 * [[Browse stored images|Images Window]]
 * [[Reports|Reports]]
 
