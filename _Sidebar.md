@@ -4,6 +4,7 @@
   * [[Charts|Desktop-Client-Charts]]
   * [[Live Charts|Desktop-Client-Live-Charts]]
   * [[Export|Desktop-Client---Export-Data]]
+  * [[View Data|Desktop-Client---View-Data]]
   * [[Images Window|Images Window]]
   * [[Reports|Reports]]
   * [[Connection Options|Desktop-Client-Connection-Options]]
