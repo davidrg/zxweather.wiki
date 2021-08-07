@@ -16,7 +16,11 @@ Some reports require specific hardware. Not all reports work over the internet.
 Reports are built in a mix of SQL, JavaScript and Mustache templates. Customisation is possible as are adding entirely new reports - the Desktop Client Report Authoring manual covers how they're built in detail.
 
 ## Data Gaps
-This report is not available over the internet. It displays all gaps in the stations historical record along with how many samples are missing and a description for the gap if one is available.
+This report behaves differently depending on how the app is connected.
+
+If connected using the Database backend, it displays all gaps in the stations historical record along with how many samples are missing and a description for the gap if one is available.
+
+If connected using the Web backend, it displays marked gaps only.
 
 ## Leaf Wet Hours
 This report requires a Davis Wireless Vantage Pro2 weather station with the optional [Wireless Leaf & Soil Moisture/Temperature Station](https://www.davisinstruments.com/products/wireless-leaf-soil-moisture-temperature-station) (#6345) and at least one [Leaf Wetness Sensor](https://www.davisinstruments.com/products/leaf-wetness-sensor-vantage-pro-and-vantage-pro2) (#6420).
