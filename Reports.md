@@ -18,9 +18,13 @@ Reports are built in a mix of SQL, JavaScript and Mustache templates. Customisat
 ## Data Gaps
 This report behaves differently depending on [[how the app is connected|Desktop-Client-Connection-Options]].
 
-If connected using the Database backend, it displays all gaps in the stations historical record along with how many samples are missing and a description for the gap if one is available.
+If connected using the Database backend, it displays all gaps in the stations historical record both marked (permanent) and unmarked along with how many samples are missing and a description for the gap if one is available:
 
-If connected using the Web backend, it displays marked gaps only.
+![Unmarked Gaps](http://fremont.zx.net.nz/~david/github_images/unmarked-gaps.png)
+
+If connected using the Web backend, it displays marked gaps only:
+
+![Marked gaps via Web backend](http://fremont.zx.net.nz/~david/github_images/marked_gaps_b.png)
 
 ## Leaf Wet Hours
 This report requires a Davis Wireless Vantage Pro2 weather station with the optional [Wireless Leaf & Soil Moisture/Temperature Station](https://www.davisinstruments.com/products/wireless-leaf-soil-moisture-temperature-station) (#6345) and at least one [Leaf Wetness Sensor](https://www.davisinstruments.com/products/leaf-wetness-sensor-vantage-pro-and-vantage-pro2) (#6420).
