@@ -4,7 +4,7 @@ Some features include:
 * Works over the internet; can be used anywhere in the world with no loss in functionality.
 * [[Custom charts|Desktop-Client-Charts]] - any variables, any timespan
 * [[Plots of current conditions|Desktop-Client-Live-Charts]]
-* Export data to CSV
+* [[Export data to CSV|Desktop-Client---Export-Data]] and other delimited text formats
 * Show data in a sortable grid optionally with an aggregate function applied
 * [[Browse stored images|Images Window]]
 * [[Reports|Reports]]
