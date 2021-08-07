@@ -11,12 +11,12 @@ The Desktop Client currently includes the following reports:
 * [Sunrise & Sunset](#sunrise--sunset)
 * [Sunshine Hours](#sunshine-hours)
 
-Some reports require specific hardware. Not all reports work over the internet.
+Some reports require specific hardware.
 
 Reports are built in a mix of SQL, JavaScript and Mustache templates. Customisation is possible as are adding entirely new reports - the Desktop Client Report Authoring manual covers how they're built in detail.
 
 ## Data Gaps
-This report behaves differently depending on how the app is connected.
+This report behaves differently depending on [[how the app is connected|Desktop-Client-Connection-Options]].
 
 If connected using the Database backend, it displays all gaps in the stations historical record along with how many samples are missing and a description for the gap if one is available.
 
