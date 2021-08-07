@@ -2,6 +2,7 @@
 * [[Home|Home]]
 * [[Desktop Client|Desktop Client]]
   * [[Charts|Desktop-Client-Charts]]
+  * [[Live Charts|Desktop-Client-Live-Charts]]
   * [[Images Window|Images Window]]
   * [[Reports|Reports]]
   * [[Connection Options|Desktop-Client-Connection-Options]]
