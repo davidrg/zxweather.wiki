@@ -10,3 +10,10 @@ Some features include:
 * [[Reports|Reports]]
 
 ![Main Window](http://weather.zx.net.nz/s/sb/desktop/images/main_window.png)
+
+In the Main Window (pictured) you can:
+* Right-click on the Current Conditions values to copy the value or plot that sensor over various timespans
+* Drag-drop the rainfall visualisation to another application or folder to save a copy
+* Double-click on a bar in the rainfall visualisation to plot a graph of rainfall over that timespan
+* Right-click on the rainfall visualisation for other plotting options or to save a copy as an image
+* Double-click on the latest camera image to pop it out into a new window or drag-drop it to another application or folder to save a copy.
