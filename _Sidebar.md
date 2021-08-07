@@ -6,3 +6,4 @@
   * [[Connection Options|Desktop-Client-Connection-Options]]
 * [[Web Interface]]
 * [[Data Loggers]]
+* [[ Weather Push]]
