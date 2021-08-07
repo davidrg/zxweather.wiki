@@ -7,7 +7,7 @@ Both options provide almost identical functionality so you can choose whatever i
 
 ## Functional differences between the two backends
 The current functional differences between the Web and Database backends are:
-* The Data Gaps report only shows marked permanent gaps when using the Web Backend. When using the Database backend it shows both Marked and Unmarked gaps.
+* The [[Data Gaps report|Reports#data-gaps]] only shows marked permanent gaps when using the Web Backend. When using the Database backend it shows both Marked and Unmarked gaps.
 * If the weather station has a camera setup the image shown on the main window may not have full metadata available and its properties dialog will only be partially populated. To view the full metadata for the image, find the image in the Images window
 
 There are plans to fix the second difference at some point, probably as part of issue [#41](../issues/41).
@@ -42,7 +42,7 @@ Any months that do not meet these requirements will be re-downloaded _unless_ th
 
 This means that months in the stations data set containing gaps will never be cached by the Desktop Client for more than 24 hours _unless_ those gaps are specifically marked in the database as permanent. Any gaps marked as permanent are ignored by the desktop client and if all gaps in a given month are marked then the month will be considered complete and permanently cacheable even though its missing data.
 
-The Data Gaps report can show gaps, both marked and unmarked, when connected via the Database Backend. You can mark unmarked gaps as permanent (and give them a label if you like) using the admin tool.
+The [[Data Gaps report|Reports#data-gaps]] can show gaps, both marked and unmarked, when connected via the Database Backend. You can mark unmarked gaps as permanent (and give them a label if you like) using the admin tool.
 
 #### Archived Stations
 Archived stations are an exception to all of this. Archived stations are effectively read-only; data-loggers should refuse to log data for archived stations and WeatherPush will refuse to stream data for Archived stations. As the dataset for an Archived station is read-only any gaps present can not be filled and so are permanent.
