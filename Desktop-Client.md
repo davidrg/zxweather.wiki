@@ -3,7 +3,7 @@ The Desktop Client is one of two user interfaces provided by zxweather (the othe
 Some features include:
 * Works over the internet; can be used anywhere in the world with no loss in functionality.
 * [[Custom charts|Desktop-Client-Charts]] - any variables, any timespan
-* Plots of current conditions
+* [[Plots of current conditions|Desktop-Client-Live-Charts]]
 * Export data to CSV
 * Show data in a sortable grid optionally with an aggregate function applied
 * [[Browse stored images|Images Window]]
