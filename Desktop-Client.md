@@ -17,3 +17,8 @@ In the Main Window (pictured) you can:
 * Double-click on a bar in the rainfall visualisation to plot a graph of rainfall over that timespan
 * Right-click on the rainfall visualisation for other plotting options or to save a copy as an image
 * Double-click on the latest camera image to pop it out into a new window or drag-drop it to another application or folder to save a copy.
+
+
+## Other Topics
+
+* [[Command Line Options|Desktop-Client---Command-Line-Options]]
