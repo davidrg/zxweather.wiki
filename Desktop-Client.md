@@ -19,6 +19,13 @@ In the Main Window (pictured) you can:
 * Double-click on the latest camera image to pop it out into a new window or drag-drop it to another application or folder to save a copy.
 
 
-## Other Topics
-
+## Topics
+* UI
+  * [[Charts|Desktop-Client-Charts]]
+  * [[Live Charts|Desktop-Client-Live-Charts]]
+  * [[Export|Desktop-Client---Export-Data]]
+  * [[View Data|Desktop-Client---View-Data]]
+  * [[Images Window|Images Window]]
+  * [[Reports|Reports]]
+* [[Connection Options|Desktop-Client-Connection-Options]]
 * [[Command Line Options|Desktop-Client---Command-Line-Options]]
