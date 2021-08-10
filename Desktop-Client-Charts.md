@@ -21,3 +21,18 @@ You can add extra graphs by right-clicking on the X axis and choosing "Add Graph
 You can also add additional X axes to the graph with different timespans. This allows you to do things like plotting this years rainfall on top of last years.
 
 Once you're done making a chart you can save it as an image (png, bmp, jpeg) or a vector graphic (svg, pdf). Or you can copy&paste it somewhere.
+
+## Examples
+
+### Title
+1 hour average wireless reception over an entire year:
+![Bad ISS Reception](http://fremont.zx.net.nz/~david/github_images/bad_iss_receipt.png)
+
+### Multiple Datasets
+This chart shows a running total of rainfall for the years 2015-2021. Resolution is hourly making for a bit over 50,000 data points all up. The chart mouse tracker is turned on highlighting points under the cursor and tagging their values on the X and Y axes. Only the X axis for the 2021 dataset is turned on. Later versions of the software support customising the tick label format to allow, for example, the year to be hidden.
+
+![Yearly rainfall with axis tags](http://fremont.zx.net.nz/~david/github_images/yearly_rainfall_with_tags.png)
+
+The data sets are:
+
+![Data Sets](http://fremont.zx.net.nz/~david/github_images/yearly_rainfall_datasets.png)
