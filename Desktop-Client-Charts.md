@@ -24,7 +24,7 @@ Once you're done making a chart you can save it as an image (png, bmp, jpeg) or 
 
 ## Examples
 
-### Title
+### Simple Chart of Wireless Reception
 1 hour average wireless reception over an entire year:
 ![Bad ISS Reception](http://fremont.zx.net.nz/~david/github_images/bad_iss_receipt.png)
 
