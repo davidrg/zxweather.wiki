@@ -285,3 +285,12 @@ $ list sessions
 #### Upload
 Available to logged in users only (via SSH). This command receives data from the client and stores it in the database. Weather Push is the supported client for this command. The data format it receives is similar to the CSV format the subscribe command supplies.
 
+### Line continuation
+The continuation character '-' lets you split a command over multiple lines. The shell will prompt for subsequent lines starting with "_". For example:
+
+```
+$ show -
+_ station "sb" -
+_ /json
+{"code": "sb", "name": "Sandy Bay, Port Charles", "hardware_type_name": "Davis Vantage Pro2 or Vantage Vue", "live_data_available": true, "hardware_type_code": "DAVIS", "config": {"is_wireless": false, "hardware_type": "PRO2CP", "has_solar_and_uv": true, "broadcast_id": null}, "sample_interval": 300, "description": "Sandy Bay, Port Charles on the Coromandel Peninsular"}
+```
